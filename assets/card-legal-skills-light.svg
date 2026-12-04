@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="274" viewBox="0 0 860 274" role="img" aria-label="Legal Skills. Governed Australian legal workflows with official-source verification and lawyer review gates. 109 skills · 17 practice areas · updated 2026-11-23.">
+<title>Legal Skills. Governed Australian legal workflows with official-source verification and lawyer review gates. 109 skills · 17 practice areas · updated 2026-11-23.</title>
+<style>
+.display{font-family:Georgia, "Iowan Old Style", "Times New Roman", serif;font-weight:400;fill:#282b26}
+.sans{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;fill:#282b26}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#596150}
+.accent{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#426333}
+.strong{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#282b26}
+.rule{stroke:#bec4b5;stroke-width:1}
+.draw{stroke:#426333;stroke-width:1;stroke-dasharray:780;animation:draw 1.4s cubic-bezier(.2,.7,.2,1) .2s backwards}
+.dot{fill:#426333;animation:pulse 2.8s ease-in-out infinite}
+.pill{fill:#eceee3;stroke:#bec4b5}
+.bar{fill:#426333;transform-box:fill-box;transform-origin:bottom;animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.rise{animation:fade .8s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:780}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes rise{from{transform:scaleY(0);opacity:0}to{transform:scaleY(1);opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="859" height="273" fill="#f5f3eb" stroke="#bec4b5"/>
+<text x="40" y="68" class="accent" font-size="15">02</text>
+<text x="110" y="72" class="display" font-size="50" letter-spacing="-1.5">Legal Skills</text>
+<rect x="688" y="42" width="132" height="28" rx="14" class="pill"/>
+<circle cx="705" cy="56" r="3.5" class="dot"/>
+<text x="717" y="60.5" class="accent" font-size="12" letter-spacing="1">OPEN SOURCE</text>
+<text x="112" y="116" class="sans" font-size="20">Governed Australian legal workflows with official-source</text>
+<text x="112" y="144" class="sans" font-size="20">verification and lawyer review gates.</text>
+<g class="rise">
+<text x="112" y="190" class="strong" font-size="17">109 skills · 17 practice areas · updated 2026-11-23</text>
+</g>
+<line x1="112" y1="218" x2="820" y2="218" class="rule"/>
+<text x="112" y="249" class="mono" font-size="15">Python · Claude Cowork · ChatGPT Work</text>
+<text x="820" y="249" class="accent" font-size="15" text-anchor="end">l0cka/legal-skills ↗</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="292" viewBox="0 0 860 292" role="img" aria-label="Cadence. 12,153 contributions (52w). SYDNEY · REFRESHED 2026-12-04 17:21 AEDT.">
+<title>Cadence. 12,153 contributions (52w). SYDNEY · REFRESHED 2026-12-04 17:21 AEDT.</title>
+<style>
+.display{font-family:Georgia, "Iowan Old Style", "Times New Roman", serif;font-weight:400;fill:#e0e2d5}
+.sans{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;fill:#e0e2d5}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#abb3a7}
+.accent{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#b8cf87}
+.strong{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#e0e2d5}
+.rule{stroke:#3b443c;stroke-width:1}
+.draw{stroke:#b8cf87;stroke-width:1;stroke-dasharray:780;animation:draw 1.4s cubic-bezier(.2,.7,.2,1) .2s backwards}
+.dot{fill:#b8cf87;animation:pulse 2.8s ease-in-out infinite}
+.pill{fill:#202620;stroke:#3b443c}
+.bar{fill:#b8cf87;transform-box:fill-box;transform-origin:bottom;animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.rise{animation:fade .8s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:780}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes rise{from{transform:scaleY(0);opacity:0}to{transform:scaleY(1);opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="859" height="291" fill="#181b1a" stroke="#3b443c"/>
+<text x="40" y="60" class="accent" font-size="15">03</text>
+<text x="111" y="64" class="display" font-size="36" letter-spacing="-0.9">Cadence</text>
+<text x="820" y="60" class="mono" font-size="14" text-anchor="end">weekly · square-root scale</text>
+<rect x="112.00" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:0ms"/>
+<rect x="125.73" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:18ms"/>
+<rect x="139.45" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:36ms"/>
+<rect x="153.18" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:54ms"/>
+<rect x="166.90" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:72ms"/>
+<rect x="180.63" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:90ms"/>
+<rect x="194.35" y="198.64" width="8" height="7.36" rx="1" class="bar" opacity="1" style="animation-delay:108ms"/>
+<rect x="208.08" y="203.55" width="8" height="2.45" rx="1" class="bar" opacity="1" style="animation-delay:126ms"/>
+<rect x="221.80" y="204.00" width="8" height="2.00" rx="1" class="bar" opacity="0.35" style="animation-delay:144ms"/>
+<rect x="235.53" y="199.06" width="8" height="6.94" rx="1" class="bar" opacity="1" style="animation-delay:162ms"/>
+<rect x="249.25" y="176.24" width="8" height="29.76" rx="1" class="bar" opacity="1" style="animation-delay:180ms"/>
+<rect x="262.98" y="163.06" width="8" height="42.94" rx="1" class="bar" opacity="1" style="animation-delay:198ms"/>
+<rect x="276.71" y="181.33" width="8" height="24.67" rx="1" class="bar" opacity="1" style="animation-delay:216ms"/>
+<rect x="290.43" y="173.62" width="8" height="32.38" rx="1" class="bar" opacity="1" style="animation-delay:234ms"/>
+<rect x="304.16" y="175.94" width="8" height="30.06" rx="1" class="bar" opacity="1" style="animation-delay:252ms"/>
+<rect x="317.88" y="151.39" width="8" height="54.61" rx="1" class="bar" opacity="1" style="animation-delay:270ms"/>
+<rect x="331.61" y="139.95" width="8" height="66.05" rx="1" class="bar" opacity="1" style="animation-delay:288ms"/>
+<rect x="345.33" y="163.98" width="8" height="42.02" rx="1" class="bar" opacity="1" style="animation-delay:306ms"/>
+<rect x="359.06" y="176.04" width="8" height="29.96" rx="1" class="bar" opacity="1" style="animation-delay:324ms"/>
+<rect x="372.78" y="162.92" width="8" height="43.08" rx="1" class="bar" opacity="1" style="animation-delay:342ms"/>
+<rect x="386.51" y="178.12" width="8" height="27.88" rx="1" class="bar" opacity="1" style="animation-delay:360ms"/>
+<rect x="400.24" y="197.50" width="8" height="8.50" rx="1" class="bar" opacity="1" style="animation-delay:378ms"/>
+<rect x="413.96" y="196.18" width="8" height="9.82" rx="1" class="bar" opacity="1" style="animation-delay:396ms"/>
+<rect x="427.69" y="181.33" width="8" height="24.67" rx="1" class="bar" opacity="1" style="animation-delay:414ms"/>
+<rect x="441.41" y="185.76" width="8" height="20.24" rx="1" class="bar" opacity="1" style="animation-delay:432ms"/>
+<rect x="455.14" y="180.85" width="8" height="25.15" rx="1" class="bar" opacity="1" style="animation-delay:450ms"/>
+<rect x="468.86" y="186.52" width="8" height="19.48" rx="1" class="bar" opacity="1" style="animation-delay:468ms"/>
+<rect x="482.59" y="178.01" width="8" height="27.99" rx="1" class="bar" opacity="1" style="animation-delay:486ms"/>
+<rect x="496.31" y="177.58" width="8" height="28.42" rx="1" class="bar" opacity="1" style="animation-delay:504ms"/>
+<rect x="510.04" y="159.68" width="8" height="46.32" rx="1" class="bar" opacity="1" style="animation-delay:522ms"/>
+<rect x="523.76" y="147.60" width="8" height="58.40" rx="1" class="bar" opacity="1" style="animation-delay:540ms"/>
+<rect x="537.49" y="182.97" width="8" height="23.03" rx="1" class="bar" opacity="1" style="animation-delay:558ms"/>
+<rect x="551.22" y="186.52" width="8" height="19.48" rx="1" class="bar" opacity="1" style="animation-delay:576ms"/>
+<rect x="564.94" y="182.07" width="8" height="23.93" rx="1" class="bar" opacity="1" style="animation-delay:594ms"/>
+<rect x="578.67" y="169.43" width="8" height="36.57" rx="1" class="bar" opacity="1" style="animation-delay:612ms"/>
+<rect x="592.39" y="167.97" width="8" height="38.03" rx="1" class="bar" opacity="1" style="animation-delay:630ms"/>
+<rect x="606.12" y="168.05" width="8" height="37.95" rx="1" class="bar" opacity="1" style="animation-delay:648ms"/>
+<rect x="619.84" y="175.24" width="8" height="30.76" rx="1" class="bar" opacity="1" style="animation-delay:666ms"/>
+<rect x="633.57" y="158.15" width="8" height="47.85" rx="1" class="bar" opacity="1" style="animation-delay:684ms"/>
+<rect x="647.29" y="148.90" width="8" height="57.10" rx="1" class="bar" opacity="1" style="animation-delay:702ms"/>
+<rect x="661.02" y="157.03" width="8" height="48.97" rx="1" class="bar" opacity="1" style="animation-delay:720ms"/>
+<rect x="674.75" y="161.82" width="8" height="44.18" rx="1" class="bar" opacity="1" style="animation-delay:738ms"/>
+<rect x="688.47" y="160.94" width="8" height="45.06" rx="1" class="bar" opacity="1" style="animation-delay:756ms"/>
+<rect x="702.20" y="155.87" width="8" height="50.13" rx="1" class="bar" opacity="1" style="animation-delay:774ms"/>
+<rect x="715.92" y="135.49" width="8" height="70.51" rx="1" class="bar" opacity="1" style="animation-delay:792ms"/>
+<rect x="729.65" y="102.00" width="8" height="104.00" rx="1" class="bar" opacity="1" style="animation-delay:810ms"/>
+<rect x="743.37" y="160.94" width="8" height="45.06" rx="1" class="bar" opacity="1" style="animation-delay:828ms"/>
+<rect x="757.10" y="153.93" width="8" height="52.07" rx="1" class="bar" opacity="1" style="animation-delay:846ms"/>
+<rect x="770.82" y="158.78" width="8" height="47.22" rx="1" class="bar" opacity="1" style="animation-delay:864ms"/>
+<rect x="784.55" y="182.97" width="8" height="23.03" rx="1" class="bar" opacity="1" style="animation-delay:882ms"/>
+<rect x="798.27" y="181.21" width="8" height="24.79" rx="1" class="bar" opacity="1" style="animation-delay:900ms"/>
+<rect x="812.00" y="176.96" width="8" height="29.04" rx="1" class="bar" opacity="1" style="animation-delay:918ms"/>
+<line x1="112" y1="207" x2="820" y2="207" class="rule"/>
+<line x1="40" y1="236" x2="820" y2="236" class="rule"/>
+<text x="40" y="267" class="strong" font-size="15">12,153 contributions (52w)</text>
+<text x="820" y="267" class="mono" font-size="15" text-anchor="end">SYDNEY · REFRESHED 2026-12-04 17:21 AEDT</text>
+</svg>
